@@ -40,4 +40,4 @@ The script will download the file directly to `My Drive/remote upload/`, verify 
 - Generating a public link requires a secondary, one-time API authentication popup during the first run of the session.
 
 ## 📜 License
-under MIT. LICENSE
+under MITNC-1.0 (MIT + No Claude). See [LICENSE](LICENSE).
